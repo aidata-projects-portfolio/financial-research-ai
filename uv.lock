@@ -174,7 +174,7 @@ wheels = [
 ]
 
 [[package]]
-name = "financial-intelligence-ai"
+name = "financial-research-ai"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [

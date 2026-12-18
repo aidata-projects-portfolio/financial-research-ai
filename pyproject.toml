@@ -1,5 +1,5 @@
 [project]
-name = "financial-intelligence-ai"
+name = "financial-research-ai"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.scripts]
-financial-intelligence-ai = "financial_intelligence_ai:main"
+financial-research-ai = "financial_research_ai:main"
 
 [build-system]
 requires = ["uv_build>=0.13.17,<0.14.0"]

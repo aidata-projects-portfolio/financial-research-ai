@@ -1,4 +1,4 @@
-from financial_intelligence_ai.ingestion.sec_client import SECClient
+from financial_research_ai.ingestion.sec_client import SECClient
 
 client = SECClient("Your Name your-email@example.com")
 
